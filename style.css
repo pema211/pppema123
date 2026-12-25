@@ -1,0 +1,308 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', Arial, sans-serif;
+    background: #F8F3FC;
+    color: #352342;
+    line-height: 1.7;
+    font-size: 17px;
+}
+
+header {
+    background: #351451;
+    color: white;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-family: 'Dancing Script', cursive;
+    font-size: 48px;
+    font-weight: 700;
+    color: #E7C9FF;
+    text-decoration: none;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 13px;
+    border-radius: 20px;
+    transition: 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+    background: #C9A8E8;
+    color: #351451;
+}
+
+.hero {
+    min-height: 480px;
+    background:
+        linear-gradient(rgba(53, 20, 81, 0.65), rgba(53, 20, 81, 0.65)),
+        url("images/bhutan.jpeg") center/cover no-repeat;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+}
+
+.hero h1 {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(55px, 8vw, 85px);
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 22px;
+    max-width: 850px;
+}
+
+.btn {
+    display: inline-block;
+    background: #8053A6;
+    color: white;
+    text-decoration: none;
+    padding: 13px 25px;
+    border-radius: 30px;
+    margin-top: 20px;
+    transition: 0.3s;
+    border: none;
+    font: inherit;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background: #351451;
+    transform: translateY(-3px);
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: 45px auto;
+}
+
+.section-title {
+    color: #542477;
+    font-size: 32px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.intro {
+    text-align: center;
+    max-width: 850px;
+    margin: 0 auto 35px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(70, 30, 100, 0.09);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(70, 30, 100, 0.18);
+}
+
+.card h3 {
+    color: #6B3C91;
+    margin-bottom: 12px;
+    font-size: 22px;
+}
+
+.page-banner {
+    background: #E9D9F5;
+    text-align: center;
+    padding: 55px 10%;
+}
+
+.page-banner h1 {
+    color: #542477;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.story-img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}
+
+.image-credit {
+    display: block;
+    font-size: 12px;
+    color: #6D6075;
+    margin-top: 8px;
+}
+
+.tip {
+    background: #F0E5FA;
+    padding: 22px;
+    border-left: 6px solid #8053A6;
+    border-radius: 10px;
+    margin-bottom: 18px;
+}
+
+.quiz-question {
+    background: white;
+    padding: 22px;
+    margin-bottom: 20px;
+    border-radius: 15px;
+    box-shadow: 0 4px 14px rgba(70, 30, 100, 0.08);
+}
+
+.quiz-question summary {
+    color: #542477;
+    font-weight: 600;
+    cursor: pointer;
+    font-size: 19px;
+}
+
+.quiz-question p {
+    margin-top: 15px;
+    background: #F0E5FA;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    max-width: 750px;
+    margin: auto;
+    box-shadow: 0 5px 18px rgba(70, 30, 100, 0.09);
+}
+
+label {
+    display: block;
+    margin: 15px 0 7px;
+    font-weight: 600;
+}
+
+input,
+textarea,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #C9A8E8;
+    border-radius: 9px;
+    font: inherit;
+    background: #FFFCFF;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+footer {
+    background: #351451;
+    color: white;
+    text-align: center;
+    padding: 25px 10%;
+    margin-top: 50px;
+}
+
+footer a {
+    color: #E7C9FF;
+}
+
+@media (max-width: 700px) {
+    header {
+        justify-content: center;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero {
+        min-height: 380px;
+    }
+
+    .page-banner h1 {
+        font-size: 32px;
+    }
+}
+/* Welcome heading hover effect */
+.hero h1 {
+    transition: all 0.4s ease;
+    cursor: pointer;
+}
+
+.hero h1:hover {
+    color: #E7C9FF;
+    transform: scale(1.08);
+    text-shadow: 0 0 20px rgba(231, 201, 255, 0.8);
+}
+
+/* Footer contact details */
+.footer-contact {
+    margin-top: 10px;
+    line-height: 2;
+}
+
+.footer-contact a {
+    color: #E7C9FF;
+    text-decoration: none;
+}
+
+.footer-contact a:hover {
+    color: white;
+    text-decoration: underline;
+}
+
+.hero {
+    min-height: 550px;
+
+    background:
+        linear-gradient(
+            rgba(53, 20, 81, 0.55),
+            rgba(53, 20, 81, 0.65)
+        ),
+        url("images/h.jpg") center/cover no-repeat;
+
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 60px 8%;
+    background-attachment: fixed;
+}
+
